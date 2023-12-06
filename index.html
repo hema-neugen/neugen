@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <title>Neugen</title>
-  <link rel="icon" href="/website-menu-04/images/Neugen_Logo.svg">
+  <link rel="icon" href="/images/neugen_logo.svg">
 
   <link rel="stylesheet" href="fonts/icomoon/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,12 +27,51 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
     crossorigin="anonymous"></script>
-<style>
-  .carousel-item img{
-    max-width: 1662px;
-    width: 100%;
-  }
-</style>
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" /> -->
+  <style>
+    .para p {
+      /* margin-bottom: 0; */
+      font-size: 16px;
+      line-height: 24px;
+      font-size: 18px;
+      color: #000000;
+      font-weight: 400;
+    }
+
+    .carousel-item img {
+      /* max-width: 1440px; */
+      width: 100%;
+      max-height: 329px;
+      height: 100%;
+    }
+
+    #carouselExampleIndicators span {
+      width: 50px;
+      height: 50px;
+    }
+
+    .font-set {
+      font-size: 20px;
+      font-weight: 400;
+    }
+
+    .font-set span,
+    .font-set ul li {
+      font-weight: 800;
+      font-size: 20px;
+      font-style: italic;
+    }
+
+    .entry-content {
+      font-size: 20px;
+      line-height: 45px;
+      font-weight: 400;
+    }
+
+    .entry-content span {
+      font-weight: 700;
+    }
+  </style>
 </head>
 
 <body>
@@ -40,7 +79,7 @@
   <div class="site-mobile-menu site-navbar-target">
     <div class="site-mobile-menu-header">
       <div class="site-mobile-menu-close mt-3">
-        <span class="icon-close2 js-menu-toggle"></span>
+        <span class="icon-close2 js-menu-toggle"></li>
       </div>
     </div>
     <div class="site-mobile-menu-body"></div>
@@ -48,17 +87,24 @@
   <!-- responsive button content load end -->
 
   <!-- nav bar start  -->
-  <header class="site-navbar  js-sticky-header site-navbar-target p-4" role="banner">
+  <header class="site-navbar js-sticky-header site-navbar-target" role="banner">
     <div class="container">
-      <div class="row align-items-center position-relative mt-2">
+      <div class="row align-items-center position-relative" style="margin-top: 31px;">
         <div class="site-logo">
-          <a class="d-flex" href="index.html"><img src="images/Neugen Logo.png" alt="logo">
-            <p>Neugen</p>
+          <a class="navbar-brand" href="index.html" style="color: #144e80 !important;font-size: 31px;font-weight: 700;">
+            <img src="images/Neugen Logo.png" width="83" height="75" class="d-inline-block" alt="">
+            Neugen
           </a>
         </div>
         <nav class="site-navigation text-right ml-auto " role="navigation">
           <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block " id="myTop">
-            <li><a href="company.html" class="nav-link ">Company</a></li>
+            <li class="has-children"> <!-- sub menu-->
+              <a id="sub" class="nav-link ">Company</a>
+              <ul class="dropdown arrow-top">
+                <li><a href="about.html" class="nav-link ">About us</a></li>
+                <li><a href="our-office.html" class="nav-link">Our Office</a></li>
+              </ul>
+            </li>
             <li class="has-children"> <!-- sub menu-->
               <a href="industries.html" id="sub" class="nav-link ">Industries</a>
               <ul class="dropdown arrow-top">
@@ -84,7 +130,7 @@
   <!-- nav bar end  -->
 
   <!-- image silder start  -->
-  <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel" data-interval="150000">
+  <div id="carouselExampleIndicators" class="carousel slide p-0 w-100" data-ride="carousel" data-interval="150000">
     <ol class="carousel-indicators">
       <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
@@ -93,14 +139,13 @@
     </ol>
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img  src="images/atm.jpg" srcset="images/atm.jpg 1020w, images/atm-375.jpg 375w " sizes="(max-width:376px) 480px,800px"  class="d-block w-100 c-img" alt="..." width="1662px" >
+        <img src="images/image-1.jpg" class="d-block w-100" width="1440" height="329">
       </div>
       <div class="carousel-item">
-        <img src="images/pcb-2.png" class="d-block w-100 c-img" alt="..." width="1662px"  >
-
+        <img src="images/image-2.jpg" class="d-block w-100" width="1440" height="329">
       </div>
       <div class="carousel-item">
-        <img src="images/imgfighterJet.png" class="d-block w-100 c-img" alt="..." width="1662px"  >
+        <img src="images/image-3.jpg" class="d-block w-100" width="1440" height="329">
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-target="#carouselExampleIndicators" data-slide="prev">
@@ -113,159 +158,120 @@
     </button>
   </div>
   <!-- image slider end  -->
-
-  <div class="para text-justify my-4 ">
-
-    <p> We are a technology company providing solutions and product support services in the Embedded Systems domain.
-    </p>
-    <p>
-      Our customers are product companies, product enabled service companies and technology companies who address
-      emerging market opportunities.
-    </p>
-    <p>
-      Our multidisciplinary hardware and software engineering team is specialized in working across Defence & Aerospace,
-      Healthcare, Industrial automation and Fintech domain, delivering high quality and cost effective solutions.
-    </p>
-    <p>
-      We foster a collaborative team environment and lasting partnerships with clients grounded in principles of trust,
-      integrity and ethical business practices.
-    </p>
+  <div class="d-flex justify-content-center heading" style="margin-top: 35px;">
+    <p>Who We Are</p>
   </div>
-  <div style="background-color: black;color: #fff;">
-    <div class="d-flex justify-content-center heading">
-      <p>OFFERINGS</p>
-    </div>
-    <div class="row mx-0 sec-1">
-      <div class="col pl-0">
-        <div class="defence col-md-10 col-md-9 col-sm-12 col-xl-10 container text-justify pr-0">
-          <p class="sub-heading">
-            Defence & Aerospace</p>
-          <p>
-            The products and solutions for safety critical applications used in Defense and Aerospace domains require
-            highly
-            reliable embedded system solutions.</p> <br>
-          <p>
-            Neugen offers technology based Ground Support Systems solutions for Manned and Unmanned air vehicles. <br>
-            These solutions accelerate the customer development process, allow customers to integrate with ease,
-            reducing
-            the risk to verify and validate the functional performance of the systems on ground, keeping cost low
-            while
-            adhering to strict military/aerospace standards.
-          </p><br>
-          <p>
-            The range of product solutions we provide include - Flight Line Tester, Ground check out Systems, Engine
-            Test
-            Equipments, Fire control checkout systems, Flight Test and space data handling system, cognitive systems
-          </p>
-        </div>
-      </div>
-      <div class="col pr-0 pl-5 ml-4 second">
-        <img srcset="images/rocket.jpg 1024w, images/rocket-640.jpg 640w, images/rocket-320.jpg 320w"
-          src="images/rocket.jpg" alt="" width="100%">
-      </div>
-    </div>
-    <div class="row mt-5 mx-0 p-0 sec-2">
-      <div class="col mr-4 p-0 first">
-        <img src="images/atm-kb.jpg"
-          srcset="images/atm-kb.jpg 1024w , images/atm-kb-640.jpg 640w images/atm-kb-320.jpg 320w" alt="" width="100%">
-      </div>
-      <div class="col mr-5 p-0 w-100 second">
-        <div class="defence col-md-10 col-md-9 col-sm-12 col-xl-12 container text-justify pr-0">
-          <p class="sub-heading">
-            Fintech</p>
-          <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
-            solutions
-            to acquire, retain and grow customer base.</p>
-          <p>
-            We provides a suite of tailored banking and retail product services to enable payment providers, banks and
-            fintech companies to run their operations efficiently at a reduced cost and increase thier up-time to
-            enable
-            high level customer satisfaction.
-          </p>
-          <p class="d-flex flex-column" style="line-height: 40px;">
-            <span> Our services include:</span>
-            <span> Multivendor product support services</span>
-            <span> Total site implementation services</span>
-            <span> Second level maintenance services</span>
-            <span> Trained professional for uninterrupted field service</span>
-            <span> Comprehensive Backend system refurbishment services</span>
-            <span> Predictive maintenance service driven by Analytics</span>
-            <span> Onsite technical support services</span>
-          </p>
-        </div>
-      </div>
-    </div>
-    <div class="row mx-0 sec-1">
-      <div class="col pl-0">
-        <div class="defence col-md-10 col-md-9 col-sm-9 col-xl-12 container text-justify pr-0">
-          <p class="sub-heading">
-            Industrial Automation</p>
-          <p> Our focus is on rendering industry standard 4.0 end to end solutions, the suite of solutions include
-            smart
-            sensor signal monitoring and measurement, actuation controls and drives, optimizing product performance
-            and
-            operational efficiency, Man machine interface and Management information systems.
-          </p>
-          <p class="d-flex flex-column">
-            <span>The range of product solutions we provide:</span>
-            <span>Security and Surveillance</span>
-            <span>Energy Management</span>
-            <span>Water Management</span>
-            <span> Product re-engineering</span>
-          </p>
+  <div class="d-flex justify-content-between entry-content">
+    <p class="col px-5 py-4" style="background-color: rgba(211, 211, 211, 0.2);">We are a <span>Technology
+        company</span> providing solutions and product support
+      services in the <span>Embedded Systems domain.</span>
+    </p>
+    <p class="col px-5 py-4">Our <span>customers</span> are Product Companies, Product Enabled Service Companies
+      and Technology Companies addressing
+      emerging market opportunities.</p>
+    <p class="col px-5 py-4" style="background-color: rgba(211, 211, 211, 0.2);">Specialized in <span>Hardware and
+        Software Engineering </span> we work across <span>
+        Defence & Aerospace, Healthcare, Industrial
+        Automation </span> and <span> Fintech</span>, focusing on high quality and cost effective solutions.</p>
+  </div>
 
+  <div class="d-flex justify-content-center heading ">
+    <p>What We Offer</p>
+  </div>
+  <div class="my-5" style="margin: 0 12% 0 6.32%;">
+    <div class="d-flex align-items-center">
+      <div class="col pl-0 d-flex justify-content-satrt">
+        <div class="col-sm-12 col-xl-12 defence font-set pl-0 text-justify font-set"
+          style="padding-right: 24.5px;font-weight: 500;max-width: 508px;">
+          <div class="sub-heading text-center mb-3">Defence & Aerospace</div>
+          <p>Safety critical applications used in Defense and Aerospace domains require
+            <span>highly reliable embedded system solutions.</span>
+          </p>
+          <p>
+            We build <span> Ground Support Systems solutions for Manned and Unmanned air vehicles</span>
+          </p>
+          <p>Our solutions :</p>
+          <ul>
+            <li>Accelerate the customer’s development process,</li>
+            <li>Integrate with ease </li>
+            <li>Reduce risk </li>
+            <li> Are Cost effective</li>
+            <li> Adhere to military/aerospace standards</li>
+          </ul>
         </div>
       </div>
-      <div class="col pr-0 pl-5 ml-4 second">
-        <img src="images/atm-kb.jpg"
-          srcset="images/atm-kb.jpg 1024w , images/atm-kb-640.jpg 640w images/atm-kb-320.jpg 320w" alt="" width="100%">
+      <div class="col d-flex justify-content-end"> 
+        <img src="images/image-rocket.jpg" srcset="" alt=""
+          style="border-radius:50px; max-width:528px;width: 100%;max-height: 617px;height: 100%;">
       </div>
     </div>
-    <div class="row mt-5 mx-0 p-0 sec-2">
+    <div class="d-flex align-items-center mt-5 ">
       <div class="col mr-4 p-0 first">
-        <img src="images/atm-kb.jpg"
-          srcset="images/atm-kb.jpg 1024w , images/atm-kb-640.jpg 640w images/atm-kb-320.jpg 320w" alt="" width="100%">
+        <img src="images/ATMServices 2.jpg"
+          style="border-radius: 31px; max-width: 508px;width: 100%;max-height: 547px;height: 100%;">
       </div>
-      <div class="col mr-5 p-0 w-100 second">
-        <div class="defence col-md-10 col-md-9 col-sm-9 col-xl-12 container text-justify pr-0">
-          <p class="sub-heading">
-            Healthcare</p>
-          <p class="d-flex flex-column">Our focus is on monitoring and managing various physiological vital parameters
-            using smart wearable
-            device for body awareness, virtual care and Ambulatory monitoring for pro-active health management. <br>
-            <br>
-            <span>The range of product solutions we provide:</span>
-            <span>Fitness monitoring device</span>
-            <span>Wearable Physiological vital monitoring device</span>
-            <span>Emotive stress and anxiety monitoring device
-            </span>
+      <div class="col d-flex justify-content-end ">
+        <div class="col-md-12 col-sm-12 col-xl-12 defence font-set text-justify p-0" style="max-width: 528px;">
+          <div class="sub-heading text-center mb-3"> Fintech</div>
+          <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
+            solutions to acquire, retain and grow customer base.
+            Our suite of tailored banking and retail product services <span>enable payment providers, banks and
+              fintech
+              companies to run their operations efficiently at a reduced cost and increase their up-time</span>
           </p>
+        </div>
+      </div>
+    </div>
+    <div class="d-flex align-items-center mt-5">
+      <div class="col pl-0 d-flex justify-content-satrt">
+        <div class="col-sm-12 col-xl-12 defence font-set pl-0 text-justify font-set"
+          style="padding-right: 24.5px;font-weight: 500;max-width: 508px;">
+          <div class="sub-heading text-center mb-3"> Industrial Automation</div>
+          <p>Our focus is on rendering industry <span>standard 4.0 end to
+              end solutions,</span> the suite of solutions include
+            <span> smart sensor signal monitoring and measurement, actuation controls and drives, optimizing product
+              performance and operational efficiency, Man machine interface and Management information systems.</span>
+          </p>
+        </div>
+      </div>
+      <div class="col d-flex justify-content-end">
+        <img src="images/ATMServices 2.jpg"
+          style="border-radius: 31px; max-width: 528px;width: 100%;max-height: 547px;height: 100%;">
+      </div>
+    </div>
+    <div class="d-flex align-items-center mt-5">
+      <div class="col mr-4 p-0 first">
+        <img src="images/ATMServices 2.jpg"
+          style="border-radius: 31px; max-width: 508px;width: 100%;max-height: 547px;height: 100%;">
+      </div>
+      <div class="col d-flex justify-content-end ">
+        <div class="col-md-12 col-sm-12 col-xl-12 defence font-set text-justify p-0" style="max-width: 528px;">
+          <div class="sub-heading text-center mb-3"> Healthcare</div>
+          <p>Our focus is on monitoring and managing various physiological vital parameters using smart wearable
+            device for body awareness, virtual care and Ambulatory monitoring for pro-active health management.
+          </p>
+          <p class="mb-0"> The range of product solutions we provide: </p>
+          <ul style="list-style: none;" class="pl-0">
+            <li><b>Fitness monitoring device</b></li>
+            <li><b>Wearable Physiological vital monitoring device</b></li>
+            <li> <b>Emotive stress and anxiety monitoring device</b></li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 
   <footer>
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-md-12 text-center">
-          <div class="menu">
-            <a href="#">Company</a>
-            <a href="#">Industries</a>
-            <a href="#">Products</a>
-            <a href="#">Service</a>
-            <a href="#">Contact</a>
-          </div>
-        </div>
+    <div class="container-lg">
+      <div class="menu col-md-12 text-center text-nowrap">
+        <a href="#">Company</a>
+        <a href="#">Industries</a>
+        <a href="#">Products</a>
+        <a href="#">Service</a>
+        <a href="#">Contact</a>
       </div>
     </div>
   </footer>
-  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
-    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
-    crossorigin="anonymous"></script>
   <script src="js/main.js"></script>
   <script src="js/jquery.sticky.js"></script>
 </body>

@@ -6,6 +6,7 @@
     .para {
         line-height: 30px;
         padding: 0 10px;
+        margin: 0;
     }
 
     .para p {
@@ -17,34 +18,19 @@
 
     .heading {
         padding-top: 30px;
-        font-weight: 500;
-        font-size: 16px;
+        font-weight: 600;
+        font-size: 24px;
     }
 
-    .defence,
-    .defence p span {
+    .defence {
         line-height: 20px !important;
         word-spacing: 0px !important;
         font-size: 12px;
     }
 
     .defence .sub-heading {
-        font-size: 14px;
+        font-size: 20px;
         font-weight: 400;
-    }
-
-    .sec-1 .second {
-        padding: 0 !important;
-        margin: 0 !important;
-    }
-
-    .sec-2 .first {
-        padding: 0 !important;
-        margin: 0 !important;
-    }
-
-    .sec-2 .second {
-        margin-right: 8px !important;
     }
 
     br {
@@ -69,13 +55,20 @@
 
 /* Small devices (landscape phones, less than 768px) */
 @media (max-width: 767.98px) {
-
-    .second {
-        margin-left: 0 !important;
-        padding: 0 !important;
+    .sticky-wrapper {
+        height: 50px !important;
     }
-    .defence,
-    .defence p span {
+
+    .js-sticky-header {
+        padding: 0 20px !important;
+    }
+
+    br {
+        display: none;
+    }
+
+
+    .defence {
         line-height: 22px !important;
         word-spacing: 0px !important;
         font-size: 16px;
@@ -83,7 +76,14 @@
 }
 
 /* Medium devices (tablets, less than 992px) */
-@media (max-width: 991.98px) {}
+@media (max-width: 991.98px) {
+
+    .defence {
+        line-height: 27px !important;
+        word-spacing: 0px !important;
+        font-size: 16px;
+    }
+}
 
 /* // Large devices (desktops, less than 1200px) */
 @media (max-width: 1199.98px) {}
@@ -94,8 +94,8 @@
 
 @media screen and (max-width:376px) {
     .site-logo img {
-        width: 80px;
-        height: 80px;
+        width: 60px;
+        height: 60px;
     }
 
     .site-mobile-menu {
@@ -103,66 +103,43 @@
     }
 
     .site-logo a p {
-        font-size: 16px;
-        margin-top: 56px !important;
+        font-size: 14px;
+        margin-top: 41px !important;
     }
-
-    /* .item img {
-      height: 100%;
-    } */
-
 
 }
 
 @media screen and (max-width:500px) {
     .site-logo img {
-        width: 70px;
+        width: 60px;
+        height: 60px;
     }
-
-    /* .sec-1 img {
-      height: 50% !important;
-    } */
 }
 
-@media screen and (max-width:380px) {
-    /* .carousel-item img { */
-    /* max-width: 500px; */
-
-    /* width: 375px;
-      min-height: 281px;
-      height: auto;
-       */
-    /* } */
-
-}
+@media screen and (max-width:380px) {}
 
 @media (min-width: 1400px) {
     .para {
         line-height: 45px;
-        padding-left: 160px;
-        padding-right: 267px;
-    }
-
-    .defence {
-        padding-left: 164px;
-    }
-
-    .sec-1 {
-        padding-top: 70px;
-    }
-
-    .sec-2 {
-        padding-left: 25px;
     }
 }
 
-/* @media (min-width:576px) {}
+@media (min-width:576px) {}
 
 @media (min-width:768px) {}
 
 @media (min-width:992px) {}
 
-@media (min-width:1200px) {}
+@media (min-width:1200px) {
+
+    .carousel-item img {
+        max-height: 510px;
+        height: 100%;
+    }
+
+    .entry-content {
+        text-align: justify;
+    }
+}
 
 @media (min-width:1400px) {}
- */
