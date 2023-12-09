@@ -49,28 +49,6 @@
       width: 50px;
       height: 50px;
     }
-
-    .font-set {
-      font-size: 20px;
-      font-weight: 400;
-    }
-
-    .font-set span,
-    .font-set ul li {
-      font-weight: 800;
-      font-size: 20px;
-      font-style: italic;
-    }
-
-    .entry-content {
-      font-size: 20px;
-      line-height: 45px;
-      font-weight: 400;
-    }
-
-    .entry-content span {
-      font-weight: 700;
-    }
   </style>
 </head>
 
@@ -91,7 +69,7 @@
     <div class="container">
       <div class="row align-items-center position-relative" style="margin-top: 31px;">
         <div class="site-logo">
-          <a class="navbar-brand" href="index.html" style="color: #144e80 !important;font-size: 31px;font-weight: 700;">
+          <a class="navbar-brand" href="index.html">
             <img src="images/Neugen Logo.png" width="83" height="75" class="d-inline-block" alt="">
             Neugen
           </a>
@@ -109,7 +87,7 @@
               <a href="industries.html" id="sub" class="nav-link ">Industries</a>
               <ul class="dropdown arrow-top">
                 <li><a href="defence.html" class="nav-link ">Defence & Aerospace</a></li>
-                <li><a href="helathcare.html" class="nav-link">Healthcare</a></li>
+                <li><a href="healthcare.html" class="nav-link">Healthcare</a></li>
                 <li><a href="fintech.html" class="nav-link">Fintech</a></li>
               </ul>
             </li>
@@ -158,110 +136,108 @@
     </button>
   </div>
   <!-- image slider end  -->
-  <div class="d-flex justify-content-center heading" style="margin-top: 35px;">
-    <p>Who We Are</p>
-  </div>
-  <div class="d-flex justify-content-between entry-content">
-    <p class="col px-5 py-4" style="background-color: rgba(211, 211, 211, 0.2);">We are a <span>Technology
-        company</span> providing solutions and product support
-      services in the <span>Embedded Systems domain.</span>
-    </p>
-    <p class="col px-5 py-4">Our <span>customers</span> are Product Companies, Product Enabled Service Companies
-      and Technology Companies addressing
-      emerging market opportunities.</p>
-    <p class="col px-5 py-4" style="background-color: rgba(211, 211, 211, 0.2);">Specialized in <span>Hardware and
-        Software Engineering </span> we work across <span>
-        Defence & Aerospace, Healthcare, Industrial
-        Automation </span> and <span> Fintech</span>, focusing on high quality and cost effective solutions.</p>
-  </div>
+  <section class="position-relative home-about-us">
+    <div class="d-flex justify-content-center heading">
+      <p>Who We Are</p>
+    </div>
+    <div class="d-flex justify-content-between home-sec-1">
+      <p class="col px-5 py-4 item-1">We are a <span>Technology
+          company</span> providing solutions and product support
+        services in the <span>Embedded Systems domain.</span>
+      </p>
+      <p class="col px-5 py-4 item-2">Our <span>customers</span> are Product Companies, Product Enabled Service
+        Companies
+        and Technology Companies addressing
+        emerging market opportunities.</p>
+      <p class="col px-5 py-4 item-3">Specialized in <span>Hardware and
+          Software Engineering </span> we work across <span>
+          Defence & Aerospace, Healthcare, Industrial
+          Automation </span> and <span> Fintech</span>, focusing on high quality and cost effective solutions.</p>
+    </div>
+  </section>
+  <section class="position-relative home-offering">
+    <div class="d-flex justify-content-center heading">
+      <p>What We Offer</p>
+    </div>
+    <div class="mt-5 home-offering-sec-2">
+      <div class="d-flex align-items-center">
+        <div class="col pl-0 d-flex justify-content-start">
+          <div class="col-sm-12 col-xl-12 px-0 text-justify content-left">
+            <div class="sub-heading text-center mb-3">Defence & Aerospace</div>
+            <p>Safety critical applications used in Defense and Aerospace domains require
+              <span>highly reliable embedded system solutions.</span>
+            </p>
+            <p>
+              We build <span> Ground Support Systems solutions for Manned and Unmanned air vehicles</span>
+            </p>
+            <p>Our solutions :</p>
+            <ul>
+              <li>Accelerate the customer’s development process,</li>
+              <li>Integrate with ease </li>
+              <li>Reduce risk </li>
+              <li> Are Cost effective</li>
+              <li> Adhere to military/aerospace standards</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col d-flex justify-content-end rocket-img">
+          <img src="images/image-rocket.jpg" srcset="" alt="">
+        </div>
+      </div>
+      <div class="d-flex align-items-center mt-5 ">
+        <div class="col mr-4 p-0 atm-img">
+          <img src="images/ATMServices 2.jpg">
+        </div>
+        <div class="col d-flex justify-content-end ">
+          <div class="col-md-12 col-sm-12 col-xl-12 text-justify p-0 content-right">
+            <div class="sub-heading text-center mb-3"> Fintech</div>
+            <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
+              solutions to acquire, retain and grow customer base.
+              Our suite of tailored banking and retail product services <span>enable payment providers, banks and
+                fintech
+                companies to run their operations efficiently at a reduced cost and increase their up-time</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex align-items-center mt-5">
+        <div class="col pl-0 d-flex justify-content-start">
+          <div class="col-sm-12 col-xl-12 px-0 text-justify content-left">
+            <div class="sub-heading text-center mb-3"> Industrial Automation</div>
+            <p>Our focus is on rendering industry <span>standard 4.0 end to
+                end solutions,</span> the suite of solutions include
+              <span> smart sensor signal monitoring and measurement, actuation controls and drives, optimizing product
+                performance and operational efficiency, Man machine interface and Management information systems.</span>
+            </p>
+          </div>
+        </div>
+        <div class="col d-flex justify-content-end atm-img">
+          <img src="images/ATMServices 2.jpg">
+        </div>
+      </div>
+      <div class="d-flex align-items-center mt-5">
+        <div class="col mr-4 p-0 atm-img">
+          <img src="images/ATMServices 2.jpg">
+        </div>
+        <div class="col d-flex justify-content-end ">
+          <div class="col-md-12 col-sm-12 col-xl-12 text-justify p-0 content-right">
+            <div class="sub-heading text-center mb-3"> Healthcare</div>
+            <p>Our focus is on monitoring and managing various physiological vital parameters using smart wearable
+              device for body awareness, virtual care and Ambulatory monitoring for pro-active health management.
+            </p>
+            <p class="mb-0"> The range of product solutions we provide: </p>
+            <ul style="list-style: none;" class="pl-0">
+              <li><b>Fitness monitoring device</b></li>
+              <li><b>Wearable Physiological vital monitoring device</b></li>
+              <li><b>Emotive stress and anxiety monitoring device</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="d-flex justify-content-center heading ">
-    <p>What We Offer</p>
-  </div>
-  <div class="my-5" style="margin: 0 12% 0 6.32%;">
-    <div class="d-flex align-items-center">
-      <div class="col pl-0 d-flex justify-content-satrt">
-        <div class="col-sm-12 col-xl-12 defence font-set pl-0 text-justify font-set"
-          style="padding-right: 24.5px;font-weight: 500;max-width: 508px;">
-          <div class="sub-heading text-center mb-3">Defence & Aerospace</div>
-          <p>Safety critical applications used in Defense and Aerospace domains require
-            <span>highly reliable embedded system solutions.</span>
-          </p>
-          <p>
-            We build <span> Ground Support Systems solutions for Manned and Unmanned air vehicles</span>
-          </p>
-          <p>Our solutions :</p>
-          <ul>
-            <li>Accelerate the customer’s development process,</li>
-            <li>Integrate with ease </li>
-            <li>Reduce risk </li>
-            <li> Are Cost effective</li>
-            <li> Adhere to military/aerospace standards</li>
-          </ul>
-        </div>
-      </div>
-      <div class="col d-flex justify-content-end"> 
-        <img src="images/image-rocket.jpg" srcset="" alt=""
-          style="border-radius:50px; max-width:528px;width: 100%;max-height: 617px;height: 100%;">
-      </div>
-    </div>
-    <div class="d-flex align-items-center mt-5 ">
-      <div class="col mr-4 p-0 first">
-        <img src="images/ATMServices 2.jpg"
-          style="border-radius: 31px; max-width: 508px;width: 100%;max-height: 547px;height: 100%;">
-      </div>
-      <div class="col d-flex justify-content-end ">
-        <div class="col-md-12 col-sm-12 col-xl-12 defence font-set text-justify p-0" style="max-width: 528px;">
-          <div class="sub-heading text-center mb-3"> Fintech</div>
-          <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
-            solutions to acquire, retain and grow customer base.
-            Our suite of tailored banking and retail product services <span>enable payment providers, banks and
-              fintech
-              companies to run their operations efficiently at a reduced cost and increase their up-time</span>
-          </p>
-        </div>
-      </div>
-    </div>
-    <div class="d-flex align-items-center mt-5">
-      <div class="col pl-0 d-flex justify-content-satrt">
-        <div class="col-sm-12 col-xl-12 defence font-set pl-0 text-justify font-set"
-          style="padding-right: 24.5px;font-weight: 500;max-width: 508px;">
-          <div class="sub-heading text-center mb-3"> Industrial Automation</div>
-          <p>Our focus is on rendering industry <span>standard 4.0 end to
-              end solutions,</span> the suite of solutions include
-            <span> smart sensor signal monitoring and measurement, actuation controls and drives, optimizing product
-              performance and operational efficiency, Man machine interface and Management information systems.</span>
-          </p>
-        </div>
-      </div>
-      <div class="col d-flex justify-content-end">
-        <img src="images/ATMServices 2.jpg"
-          style="border-radius: 31px; max-width: 528px;width: 100%;max-height: 547px;height: 100%;">
-      </div>
-    </div>
-    <div class="d-flex align-items-center mt-5">
-      <div class="col mr-4 p-0 first">
-        <img src="images/ATMServices 2.jpg"
-          style="border-radius: 31px; max-width: 508px;width: 100%;max-height: 547px;height: 100%;">
-      </div>
-      <div class="col d-flex justify-content-end ">
-        <div class="col-md-12 col-sm-12 col-xl-12 defence font-set text-justify p-0" style="max-width: 528px;">
-          <div class="sub-heading text-center mb-3"> Healthcare</div>
-          <p>Our focus is on monitoring and managing various physiological vital parameters using smart wearable
-            device for body awareness, virtual care and Ambulatory monitoring for pro-active health management.
-          </p>
-          <p class="mb-0"> The range of product solutions we provide: </p>
-          <ul style="list-style: none;" class="pl-0">
-            <li><b>Fitness monitoring device</b></li>
-            <li><b>Wearable Physiological vital monitoring device</b></li>
-            <li> <b>Emotive stress and anxiety monitoring device</b></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <footer>
+  <footer class="position-relative">
     <div class="container-lg">
       <div class="menu col-md-12 text-center text-nowrap">
         <a href="#">Company</a>

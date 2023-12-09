@@ -2,7 +2,7 @@
 
 body {
   margin: 0;
-  padding: 0; 
+  padding: 0;
   background-color: #fff;
   position: relative;
   font-family: 'Lato', sans-serif !important;
@@ -54,7 +54,7 @@ a::after {
   height: 2px;
   bottom: 0;
   left: 0;
-  background-color: #144e80 !important;
+  background-color: #0E4072 !important;
 }
 
 a:hover::after {
@@ -119,7 +119,7 @@ a:hover::after {
   margin-left: 15px;
   margin-right: 15px;
   padding: 20px 1px;
-  color: #144e80 !important;
+  color: #0E4072 !important;
   display: inline-block;
   text-decoration: none !important;
   padding-bottom: 0;
@@ -152,7 +152,7 @@ a:hover::after {
   -webkit-transition: 0s all;
   -o-transition: 0s all;
   transition: 0s all;
-  color: #144e80 !important;
+  color: #0E4072 !important;
   font-size: 16px;
 }
 
@@ -273,11 +273,11 @@ a:hover::after {
   padding: 10px 20px;
   display: block;
   position: relative;
-  color: #144e80 !important;
+  color: #0E4072 !important;
 }
 
 .site-mobile-menu .site-nav-wrap a:hover {
-  color: #144e80 !important;
+  color: #0E4072 !important;
 }
 
 .site-mobile-menu .site-nav-wrap li {
@@ -401,7 +401,7 @@ a:hover::after {
 }
 
 .sticky-wrapper .site-navbar .site-logo a {
-  color: #fff;
+  color: #0E4072;
 }
 
 .sticky-wrapper .site-navbar ul li a {
@@ -419,11 +419,11 @@ a:hover::after {
 }
 
 .sticky-wrapper.is-sticky .site-navbar .site-logo a {
-  color: #144e80;
+  color: #0E4072;
 }
 
 .sticky-wrapper.is-sticky .site-navbar ul li a.active {
-  color: #144e80 !important
+  color: #0E4072 !important
 }
 
 .sticky-wrapper .shrink {
@@ -483,28 +483,20 @@ nav ul>li>a:hover:after,
 
 /* 06-11-2023 */
 
-.site-logo a p {
-  color: #144e80 !important;
-  font-size: 24px;
-  margin-top: 67px;
+.site-logo a {
+  color: #0E4072 !important;
+  font-size: 31px;
   font-weight: 700;
 }
 
-.heading {
-  font-weight: 700;
-  font-size: 24px;
-}
-
-.sub-heading {
-  font-size: 24px;
-  font-weight: 600;
-}
 
 /* footer  */
 footer {
+  top: 103px;
   padding: 22px 0;
   background: #BCB3B3;
 }
+
 footer .menu {
   word-spacing: 35px;
 }
@@ -527,11 +519,6 @@ footer .menu a {
   background-color: white;
 }
 
-.defence {
-  /* color: #fff !important; */
-  line-height: 32px;
-  word-spacing: 5px;
-}
 .para p {
   font-size: 16px;
   line-height: 24px;
@@ -552,24 +539,97 @@ footer .menu a {
   height: 50px;
 }
 
-.font-set {
-  font-size: 20px;
-  font-weight: 400;
+
+:root {
+  /* font  color */
+  --neugen-font-color: #D3D3D333;
+  /* background color  */
+  --neugen-background-color-grey: #D3D3D333;
+
+  /* font size  */
+  --neugen-font-size-16: 16px;
+  --neugen-font-size-18: 18px;
+  --neugen-font-size-20: 20px;
+  --neugen-font-size-22: 22px;
+  --neugen-font-size-24: 24px;
+
+  /* font-weight  */
+  --neugen-font-weight-normal: 400;
+  --neugen-font-weight-medium: 500;
+  --neugen-font-weight-semi-bold: 600;
+  --neugen-font-weight-bold: 700;
+  --neugen-font-weight-extra-bold: 800;
 }
 
-.font-set span,
-.font-set ul li {
+.heading {
+  font-weight: var(--neugen-font-weight-bold);
+  font-size: 24px;
+}
+
+.sub-heading {
+  font-size: 24px !important;
+  font-weight: var(--neugen-font-weight-semi-bold) !important;
+}
+
+/* home page start  */
+.home-about-us {
+  top: 40px;
+}
+
+.home-sec-1 {
+  font-size: 20px;
+  line-height: 45px;
+  font-weight: var(--neugen-font-weight-normal);
+}
+
+.home-sec-1 span {
+  font-weight: var(--neugen-font-weight-extra-bold)
+}
+
+.home-sec-1 .item-1,
+.home-sec-1 .item-3 {
+  background-color: var(--neugen-background-color-grey);
+}
+
+.home-offering {
+  top: 81px;
+}
+
+.home-offering-sec-2 {
+  margin: 0 12% 0 6.32%;
+  font-size: 20px;
+  font-weight: var(--neugen-font-weight-normal);
+  line-height: 32px;
+  word-spacing: 5px;
+}
+
+.content-left {
+  max-width: 508px !important;
+}
+
+.content-right {
+  max-width: 528px !important;
+}
+
+.rocket-img img {
+  /* border-radius: 50px */
+  max-width: 528px;
+  width: 100%;
+  max-height: 617px;
+  height: 100%;
+}
+
+.atm-img {
+  border-radius: 31px;
+  max-width: 508px;
+  width: 100%;
+  max-height: 547px;
+  height: 100%;
+}
+
+/* .home-offering-sec-2 span,
+.home-offering-sec-2 ul li {
   font-weight: 800;
   font-size: 20px;
   font-style: italic;
-}
-
-.entry-content {
-  font-size: 20px;
-  line-height: 45px;
-  font-weight: 400;
-}
-
-.entry-content span {
-  font-weight: 700;
-}
+} */
