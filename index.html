@@ -27,29 +27,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
     crossorigin="anonymous"></script>
-  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" /> -->
-  <style>
-    .para p {
-      /* margin-bottom: 0; */
-      font-size: 16px;
-      line-height: 24px;
-      font-size: 18px;
-      color: #000000;
-      font-weight: 400;
-    }
 
-    .carousel-item img {
-      /* max-width: 1440px; */
-      width: 100%;
-      max-height: 329px;
-      height: 100%;
-    }
-
-    #carouselExampleIndicators span {
-      width: 50px;
-      height: 50px;
-    }
-  </style>
 </head>
 
 <body>
@@ -66,49 +44,57 @@
 
   <!-- nav bar start  -->
   <header class="site-navbar js-sticky-header site-navbar-target" role="banner">
-    <div class="container">
-      <div class="row align-items-center position-relative" style="margin-top: 31px;">
-        <div class="site-logo">
-          <a class="navbar-brand" href="index.html">
-            <img src="images/Neugen Logo.png" width="83" height="75" class="d-inline-block" alt="">
-            Neugen
-          </a>
-        </div>
-        <nav class="site-navigation text-right ml-auto " role="navigation">
-          <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block " id="myTop">
-            <li class="has-children"> <!-- sub menu-->
-              <a id="sub" class="nav-link ">Company</a>
-              <ul class="dropdown arrow-top">
-                <li><a href="about.html" class="nav-link ">About us</a></li>
-                <li><a href="our-office.html" class="nav-link">Our Office</a></li>
-              </ul>
-            </li>
-            <li class="has-children"> <!-- sub menu-->
-              <a href="industries.html" id="sub" class="nav-link ">Industries</a>
-              <ul class="dropdown arrow-top">
-                <li><a href="defence.html" class="nav-link ">Defence & Aerospace</a></li>
-                <li><a href="healthcare.html" class="nav-link">Healthcare</a></li>
-                <li><a href="fintech.html" class="nav-link">Fintech</a></li>
-              </ul>
-            </li>
-            <li><a href="products.html" class="nav-link">Products</a></li>
-            <li><a href="services.html" class="nav-link">Services</a></li>
-            <li><a href="contact-us.html" class="nav-link">Contact Us</a></li>
-          </ul>
-        </nav>
-        <!-- </div> -->
 
-        <div class="toggle-button d-inline-block d-lg-none"><a href="#"
-            class="site-menu-toggle p-3 js-menu-toggle text-black"><span class="icon-menu h3"></span></a>
-        </div>
+    <div class="row align-items-center  nav-container">
+      <div class="site-logo">
+        <a class="navbar-brand nav-link" href="index.html">
+          <img src="images/Neugen Logo.png" width="83" height="75" class="d-inline-block" alt="">
+          Neugen
+        </a>
+      </div>
+      <nav class="site-navigation text-right ml-auto " role="navigation">
+        <ul class="site-menu main-menu js-clone-nav ml-auto d-none d-lg-block " id="myTop">
+          <li class="has-children"> <!-- sub menu-->
+            <a id="sub" class="nav-link nav-btn">Company</a>
+            <ul class="dropdown arrow-top">
+              <li><a href="about.html" class="nav-link ">about us</a></li>
+              <li><a href="our-office.html" class="nav-link">our offices</a></li>
+            </ul>
+          </li>
+          <li class="has-children"> <!-- sub menu-->
+            <a id="sub" class="nav-link nav-btn">Solutions</a>
+            <ul class="dropdown arrow-top">
+              <li><a href="products.html" class="nav-link">Products</a></li>
+              <li><a href="projects.html" class="nav-link">Projects</a></li>
+            </ul>
+          </li>
+          <li class="has-children"> <!-- sub menu-->
+            <a id="sub" class="nav-link nav-btn">Services</a>
+            <ul class="dropdown arrow-top">
+              <li><a href="defence.html" class="nav-link ">Defence & Aerospace</a></li>
+              <li><a href="healthcare.html" class="nav-link">Healthcare</a></li>
+              <li><a href="fintech.html" class="nav-link">Fintech</a></li>
+            </ul>
+          </li>
+          <li><a href="contact-us.html" class="nav-link text-nowrap">Contact Us</a></li>
+        </ul>
+      </nav>
+      <!-- </div> -->
+
+      <div class="toggle-button d-inline-block d-lg-none"><a href="#"
+          class="site-menu-toggle p-3 js-menu-toggle text-black"><span class="icon-menu h3"></span></a>
       </div>
     </div>
+    </div>
+
+
   </header>
 
   <!-- nav bar end  -->
 
   <!-- image silder start  -->
-  <div id="carouselExampleIndicators" class="carousel slide p-0 w-100" data-ride="carousel" data-interval="150000">
+  <div id="carouselExampleIndicators" class="carousel slide p-0 w-100" style="top: 28px;" data-ride="carousel"
+    data-interval="150000">
     <ol class="carousel-indicators">
       <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
@@ -117,13 +103,13 @@
     </ol>
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img src="images/image-1.jpg" class="d-block w-100" width="1440" height="329">
+        <img src="images/image-1.jpg" class="d-block w-100" width="1440">
       </div>
       <div class="carousel-item">
-        <img src="images/image-2.jpg" class="d-block w-100" width="1440" height="329">
+        <img src="images/image-2.jpg" class="d-block w-100" width="1440">
       </div>
       <div class="carousel-item">
-        <img src="images/image-3.jpg" class="d-block w-100" width="1440" height="329">
+        <img src="images/image-3.jpg" class="d-block w-100" width="1440">
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-target="#carouselExampleIndicators" data-slide="prev">
@@ -136,39 +122,39 @@
     </button>
   </div>
   <!-- image slider end  -->
-  <section class="position-relative home-about-us">
+  <section class="home-about-us" style="margin-top: 58px;">
     <div class="d-flex justify-content-center heading">
       <p>Who We Are</p>
     </div>
     <div class="d-flex justify-content-between home-sec-1">
-      <p class="col px-5 py-4 item-1">We are a <span>Technology
-          company</span> providing solutions and product support
-        services in the <span>Embedded Systems domain.</span>
+      <p class="col item-1">We are a Technology
+        company providing solutions and product support
+        services in the Embedded Systems domain.
       </p>
-      <p class="col px-5 py-4 item-2">Our <span>customers</span> are Product Companies, Product Enabled Service
+      <p class="col item-2">Our customers are Product Companies, Product Enabled Service
         Companies
         and Technology Companies addressing
         emerging market opportunities.</p>
-      <p class="col px-5 py-4 item-3">Specialized in <span>Hardware and
-          Software Engineering </span> we work across <span>
-          Defence & Aerospace, Healthcare, Industrial
-          Automation </span> and <span> Fintech</span>, focusing on high quality and cost effective solutions.</p>
+      <p class="col item-3">Specialized in Hardware and
+        Software Engineering we work across
+        Defence & Aerospace, Healthcare, Industrial
+        Automation and Fintech, focusing on high quality and cost effective solutions.</p>
     </div>
   </section>
-  <section class="position-relative home-offering">
+  <section class="home-offering">
     <div class="d-flex justify-content-center heading">
       <p>What We Offer</p>
     </div>
-    <div class="mt-5 home-offering-sec-2">
-      <div class="d-flex align-items-center">
-        <div class="col pl-0 d-flex justify-content-start">
-          <div class="col-sm-12 col-xl-12 px-0 text-justify content-left">
+    <div class="home-offering-sec-2">
+      <div class="d-flex align-items-center sec-1">
+        <div class="col desc">
+          <div class="col-sm-12 col-xl-12 text-justify ">
             <div class="sub-heading text-center mb-3">Defence & Aerospace</div>
             <p>Safety critical applications used in Defense and Aerospace domains require
-              <span>highly reliable embedded system solutions.</span>
+              highly reliable embedded system solutions.
             </p>
             <p>
-              We build <span> Ground Support Systems solutions for Manned and Unmanned air vehicles</span>
+              We build Ground Support Systems solutions for Manned and Unmanned air vehicles
             </p>
             <p>Our solutions :</p>
             <ul>
@@ -180,72 +166,64 @@
             </ul>
           </div>
         </div>
-        <div class="col d-flex justify-content-end rocket-img">
+        <div class="col d-flex justify-content-end rocket-img p-0">
           <img src="images/image-rocket.jpg" srcset="" alt="">
         </div>
       </div>
-      <div class="d-flex align-items-center mt-5 ">
-        <div class="col mr-4 p-0 atm-img">
-          <img src="images/ATMServices 2.jpg">
+      <div class="d-flex align-items-center sec-2">
+        <div class="col p-0 atm-img">
+          <img src="images/atm-key.jpg" width="100%">
         </div>
-        <div class="col d-flex justify-content-end ">
-          <div class="col-md-12 col-sm-12 col-xl-12 text-justify p-0 content-right">
-            <div class="sub-heading text-center mb-3"> Fintech</div>
-            <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
-              solutions to acquire, retain and grow customer base.
-              Our suite of tailored banking and retail product services <span>enable payment providers, banks and
-                fintech
-                companies to run their operations efficiently at a reduced cost and increase their up-time</span>
-            </p>
-          </div>
+        <div class="col desc text-justify  ">
+          <div class="sub-heading text-center mb-3"> Fintech</div>
+          <p>Banks, Merchant Aggregators and Fintech companies rapidly build and ship banking embedded finance
+            solutions to acquire, retain and grow customer base.
+            Our suite of tailored banking and retail product services enable payment providers, banks and
+            fintech
+            companies to run their operations efficiently at a reduced cost and increase their up-time
+          </p>
         </div>
       </div>
-      <div class="d-flex align-items-center mt-5">
-        <div class="col pl-0 d-flex justify-content-start">
-          <div class="col-sm-12 col-xl-12 px-0 text-justify content-left">
-            <div class="sub-heading text-center mb-3"> Industrial Automation</div>
-            <p>Our focus is on rendering industry <span>standard 4.0 end to
-                end solutions,</span> the suite of solutions include
-              <span> smart sensor signal monitoring and measurement, actuation controls and drives, optimizing product
-                performance and operational efficiency, Man machine interface and Management information systems.</span>
-            </p>
-          </div>
+      <div class="d-flex align-items-center sec-3">
+        <div class="col desc text-justify p-0 text-justify p-0">
+          <div class="sub-heading text-center mb-3"> Industrial Automation</div>
+          <p>Our focus is on rendering industry standard 4.0 end to
+            end solutions, the suite of solutions include
+            smart sensor signal monitoring and measurement, actuation controls and drives, optimizing product
+            performance and operational efficiency, Man machine interface and Management information systems.
+          </p>
         </div>
-        <div class="col d-flex justify-content-end atm-img">
-          <img src="images/ATMServices 2.jpg">
+        <div class="col d-flex justify-content-end industry-img">
+          <img src="images/industrialAutomation.jpg" srcset="" alt="">
         </div>
       </div>
-      <div class="d-flex align-items-center mt-5">
-        <div class="col mr-4 p-0 atm-img">
-          <img src="images/ATMServices 2.jpg">
+      <div class="d-flex align-items-center sec-4">
+        <div class="col health-care">
+          <img src="images/healthcare.jpg" srcset="" alt="">
         </div>
-        <div class="col d-flex justify-content-end ">
-          <div class="col-md-12 col-sm-12 col-xl-12 text-justify p-0 content-right">
-            <div class="sub-heading text-center mb-3"> Healthcare</div>
-            <p>Our focus is on monitoring and managing various physiological vital parameters using smart wearable
-              device for body awareness, virtual care and Ambulatory monitoring for pro-active health management.
-            </p>
-            <p class="mb-0"> The range of product solutions we provide: </p>
-            <ul style="list-style: none;" class="pl-0">
-              <li><b>Fitness monitoring device</b></li>
-              <li><b>Wearable Physiological vital monitoring device</b></li>
-              <li><b>Emotive stress and anxiety monitoring device</b></li>
-            </ul>
-          </div>
+        <div class="col desc text-justify">
+          <div class="sub-heading text-center mb-3"> Healthcare</div>
+          <p>Our focus is on monitoring and managing various physiological vital parameters using smart wearable
+            device for body awareness, virtual care and Ambulatory monitoring for pro-active health management.
+          </p>
+          <p class="mb-0"> The range of product solutions we provide: </p>
+          <ul style="list-style: none;" class="pl-0">
+            <li>Fitness monitoring device</li>
+            <li>Wearable Physiological vital monitoring device</li>
+            <li>Emotive stress and anxiety monitoring device</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="position-relative">
-    <div class="container-lg">
-      <div class="menu col-md-12 text-center text-nowrap">
-        <a href="#">Company</a>
-        <a href="#">Industries</a>
-        <a href="#">Products</a>
-        <a href="#">Service</a>
-        <a href="#">Contact</a>
-      </div>
+  <footer>
+    <div class="d-flex menu">
+      <a href="index.html">Company</a>
+      <a href="#">Industries</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Service</a>
+      <a href="contact-us.html">Contact</a>
     </div>
   </footer>
   <script src="js/main.js"></script>
