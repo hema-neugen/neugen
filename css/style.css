@@ -1,12 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap'); */
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
 body {
   margin: 0;
   padding: 0;
   background-color: #fff;
   position: relative;
-  font-family: 'Lato', sans-serif !important;
+  font-family: 'Inter', sans-serif !important;
 }
+* {
+  font-family: "Inter", sans-serif;
+}
+
 
 body:before {
   content: "";
@@ -518,7 +523,7 @@ footer .menu a {
   color: var(--neugen-secondary-font-color);
   letter-spacing: 1px;
   font-size: 16px;
-  font-weight: var(--neugen-font-weight-normal);
+  font-weight: normal;
   line-height: 56px;
 
 }
@@ -544,33 +549,17 @@ footer .menu a {
   --primary-background-color: #ffffff;
   --neugen-aboutus-background-color: #EEEFF0;
   --primary-background-color: #000;
-
-  /* font size  */
-  --neugen-font-size-12: 12px;
-  --neugen-font-size-14: 14px;
-  --neugen-font-size-16: 16px;
-  --neugen-font-size-18: 18px;
-  --neugen-font-size-20: 20px;
-  --neugen-font-size-22: 22px;
-  --neugen-font-size-24: 24px;
-
-  /* font-weight  */
-  --neugen-font-weight-normal: 400;
-  --neugen-font-weight-medium: 500;
-  --neugen-font-weight-semi-bold: 600;
-  --neugen-font-weight-bold: 700;
-  --neugen-font-weight-extra-bold: 800;
 }
 
 .heading {
-  font-weight: var(--neugen-font-weight-bold);
-  font-size: var(--neugen-font-size-22);
+  font-weight: bold;
+  font-size: 22px;
   line-height: 26px;
 }
 
 .sub-heading {
-  font-size: var(--neugen-font-size-20);
-  font-weight: var(--neugen-font-weight-medium) !important;
+  font-size: 20px;
+  font-weight: 500 !important;
   line-height: 56px;
   letter-spacing: 4px;
 }
@@ -583,12 +572,19 @@ footer .menu a {
 .home-sec-1 {
   font-size: 18px;
   line-height: 39px;
-  font-weight: var(--neugen-font-weight-normal);
+  font-weight: normal;
   letter-spacing: 1px;
 }
 
+.home-sec-1 p{
+  font-size: 18px;
+  line-height: 39px;
+  font-weight: normal;
+  letter-spacing: 1px;
+  height: 225px;
+}
 .home-sec-1 span {
-  font-weight: var(--neugen-font-weight-extra-bold)
+  font-weight: 800;
 }
 
 .item-1,
@@ -613,8 +609,8 @@ footer .menu a {
 }
 
 .home-offering-sec-2 {
-  font-size: var(--neugen-font-size-18);
-  font-weight: var(--neugen-font-weight-normal);
+  font-size: 18px;
+  font-weight: normal;
   line-height: 32px;
   max-width: 1248px;
   word-spacing: 5px;
@@ -640,8 +636,8 @@ footer .menu a {
 
 .sec-1 .desc {
   max-width: 528px !important;
-  font-size: var(--neugen-font-size-18);
-  font-weight: var(--neugen-font-weight-normal);
+  font-size: 18px;
+  font-weight: normal;
   line-height: 32px;
   letter-spacing: 1px;
   padding: 0 !important;
@@ -649,14 +645,13 @@ footer .menu a {
 }
 
 .sec-1 .desc ul {
-  font-style: italic;
-  font-weight: var(--neugen-font-weight-medium);
+  font-weight: 400;
 }
 
 .sec-2 .desc {
   max-width: 524px !important;
-  font-size: var(--neugen-font-size-18);
-  font-weight: var(--neugen-font-weight-normal);
+  font-size: 18px;
+  font-weight: normal;
   line-height: 32px;
   letter-spacing: 1px;
   margin-left: 63px;
@@ -665,8 +660,8 @@ footer .menu a {
 
 .sec-3 .desc {
   max-width: 508px !important;
-  font-size: var(--neugen-font-size-18);
-  font-weight: var(--neugen-font-weight-normal);
+  font-size: 18px;
+  font-weight: normal;
   line-height: 32px;
   letter-spacing: 1px;
   padding: 0 !important;
@@ -675,8 +670,8 @@ footer .menu a {
 
 .sec-4 .desc {
   max-width: 508px !important;
-  font-size: var(--neugen-font-size-18);
-  font-weight: var(--neugen-font-weight-normal);
+  font-size: 18px;
+  font-weight: normal;
   line-height: 32px;
   letter-spacing: 1px;
   padding: 0 !important;
@@ -744,14 +739,14 @@ footer .menu a {
 
 .about-us-heading {
   font-size: 24px;
-  font-weight: var(--neugen-font-weight-semi-bold);
+  font-weight:600;
   line-height: 28.8px;
 }
 
 .about-us-content {
   font-size: 1.25em;
   line-height: 45px;
-  font-weight: var(--neugen-font-weight-normal);
+  font-weight: normal;
 }
 
 .carousel-item,
@@ -843,7 +838,7 @@ footer .menu a {
 /* projects page  */
 .solution-section {
   letter-spacing: 1px;
-  margin: 73px 80px 196px;
+  margin: 73px 175px 196px 166px;
   letter-spacing: 1px;
 }
 
@@ -881,11 +876,25 @@ footer .menu a {
   margin-bottom: 138px;
   line-height: 35px;
   display: flex;
+  width: 1090px;
+}
+
+.sol-sec-4 img {
+  max-width: 536px;
+  min-height: 543px;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 40px 0;
 }
 
 .sol-sec-4 .step-1 {
-  margin-left: 43px;
+  margin-left: 43.5px;
   min-height: 438px;
+  min-width: 510px;
+  min-height: 626px;
+  background-color: #EEEFF066;
+  padding: 34px 41px 11px 22px;
 }
 
 .sol-sec-5 {
@@ -936,7 +945,7 @@ footer .menu a {
 }
 
 .solution-container {
-  width: 478px;
+  max-width: 478px;
 }
 
 
@@ -1021,11 +1030,10 @@ footer .menu a {
   } */
   .sol-sec-4 .step-1 {
     margin-left: 30px;
+    min-height: 438px;
+    min-width: 424px;
   }
 
-  .product img {
-    max-width: 244px !important;
-  }
 
   .product-section {
     max-width: 1248px;
@@ -1033,8 +1041,8 @@ footer .menu a {
   }
 
   .product-sec-2 .step-1 {
-    width: 805px;
-    padding: 0 22px !important;
+    padding: 0 22px;
+    margin: 0 22px 0 !important;
   }
 
   .product-sec-3 {
@@ -1042,10 +1050,44 @@ footer .menu a {
   }
 
   /* product page */
-  .product-sec-1 {
-    align-items: center;
+
+  .sol-sec-4 {
+    width: 993px;
   }
+  .home-offering-sec-2{
+    margin-right: 60px;
+    margin-left: 60px;
+  }
+  .sec-1 .desc{
+    margin-right: 36px;
+  }
+  
+  .sec-2 .desc{
+    margin-left: 25px;
+  }
+  .sec-3 .desc{
+    margin-right: 20px;
+  }
+  .sec-4 .desc{
+    margin-left: 20px;
+  }
+  .sec-1,.sec-2,.sec-3 ,.sec-4{
+    margin-top: 50px;
 }
+.home-offering .heading{
+  margin: 41px 0 50px;
+}
+/* service page */
+.services-section{
+    margin: 22px 60px 50px !important;
+}
+.services-img img{
+  width: 100%;
+  height: 100%;
+}
+.services-title {
+  margin-bottom: 35px !important;
+}}
 
 @media (max-width: 1200px) {
   .hr-1 {
@@ -1069,7 +1111,7 @@ footer .menu a {
 
 
   .site-navbar .site-navigation .site-menu>li>a {
-    margin-right: 43px;
+    margin-right: 35px;
   }
 
   .solution-section {
@@ -1343,11 +1385,6 @@ footer .menu a {
   max-width: 452px;
 }
 
-.sol-sec-4 .step-1 {
-  background-color: #EEEFF066;
-  padding: 34px 41px 11px 22px;
-}
-
 .sol-sec-6 .section-area {
   padding: 34px 81px 54px;
 }
@@ -1376,28 +1413,84 @@ footer .menu a {
 /* products section */
 .product-section {
   max-width: 1248px;
-  margin: 97px 96px 117px;
+  margin: 69px 99px 117px 95px;
 }
 
 .product-title {
   font-size: 24px;
   font-weight: 600;
   line-height: 29.5px;
-  margin-bottom: 41px;
+  margin-bottom: 70px;
 }
 
-.product img {
+.product-sec-1 img {
   width: 100%;
   max-width: 396px;
-  height: 100%;
 }
 
 .product-sec-1 .step-1 {
   width: 787px;
-  margin: 8px 40px 8px 25px;
+  margin: 8px 33px 8px 25px;
 }
 
 .product-sec-2 .step-1 {
   width: 805px;
-  padding: 37px 22px 87px;
+  margin: 37px 22px 87px;
+}
+
+@media (max-width: 769px) {
+  .sol-sec-4 img {
+    max-width: 329px;
+    min-height: 409px;
+  }
+
+  .solution-top {
+    padding: 40px 18px;
+  }
+}
+
+.product-sec-3 img {
+  width: 400px;
+}
+
+.product-sec-1 {
+  margin-bottom: 63px;
+  background-color: #EEEFF063;
+  max-width: 1248px;
+  min-height: 352px;
+}
+
+.product-sec-2 {
+  margin-bottom: 77px;
+  min-height: 309px;
+  max-width: 1249px;
+  background-color: #EEEFF063;
+}
+
+.product-sec-3 {
+  margin-bottom: 84px;
+  background-color: #EEEFF063;
+  min-height: 373px;
+}
+
+.product-sec-3 .step-1 {
+  max-width: 846px;
+  margin: 12px 26px 0 19px;
+}
+.services-section {
+  margin: 22px 175px 50px;
+  letter-spacing: 1px;
+}
+.services-title{
+ 
+  margin-bottom: 63px;
+}
+.services-title p{ font-size: 24px;
+  font-weight: 600;
+  line-height: 29.5px;
+  margin-bottom: 0 !important;
+}
+.services-img img{
+  width: 100%;
+  height: 100%;
 }
