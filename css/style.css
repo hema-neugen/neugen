@@ -607,7 +607,7 @@ footer .menu a {
 }
 
 .home-offering .heading {
-  margin: 76px 0 95px;
+  margin: 38px 0 45px;
 
 }
 
@@ -732,18 +732,19 @@ footer .menu a {
 .about-section {
   background-color: var(--neugen-aboutus-background-color);
   height: 528px;
-  top: 113px;
+  /* top: 52px; */
   margin-bottom: 143px;
 }
 
-.about-section div {
-  margin: 0 6.26%;
-}
+/* .about-section div {
+  margin: 42px 95px 0;
+} */
 
 .about-us-heading {
   font-size: 24px;
   font-weight: 600;
   line-height: 28.8px;
+  margin-bottom: 45px;
 }
 
 .about-us-content {
@@ -915,7 +916,8 @@ footer .menu a {
 .sol-sec-5 .step-1 {
   background-color: #EEEFF063;
   min-height: 367px;
-  padding: 0 29px 24px
+  padding: 0 29px 24px;
+  margin-right: 48px;
 }
 
 .sol-sec-6 {
@@ -1428,7 +1430,7 @@ footer .menu a {
 /* products section */
 .product-section {
   max-width: 1248px;
-  margin: 69px 99px 117px 95px;
+  margin: 49px 99px 117px 95px;
 }
 
 .product-title {
